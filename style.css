@@ -1,0 +1,112 @@
+body {
+    background-color: #E8D9D6; 
+    color: #271908;
+    font-family: "Poppins",sans-serif;
+    margin: 0; /* 画面の端の隙間をなくす */
+}
+
+h1 {
+    font-size: 140px;
+    font-weight: 700;
+    white-space: nowrap;
+    margin-top: 0; /* 見出しの上の余白を消す */
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px;
+    position: relative; /*　写真を置くときの基準にする */
+    min-height: 780px; /* 写真がカードに重ならないように */
+}
+
+.hero-image {
+    position: absolute; /* 好きな場所に置く */
+    top: 0;             /* 上にぴったり */
+    right: -130px;           /* 右にはみ出す */
+    width: 1177px;
+    max-width: 67%;     /* 画面の67％まで */
+}
+
+.hero-image img {
+    display: block;
+    width: 115%;
+    height: auto;
+}
+
+.hero-text img {
+    display: block;
+    width: 270px;
+    margin-bottom: -92px; /* マイナスにすると下の見出しと重なる */
+    margin-left: -10px; /* 数字を増やすと右に動く */
+}
+
+.hero-text {
+    width: 50%;
+    padding-bottom: 120px; /* 70pxなら約35px上がる */
+    z-index: 1; /* 写真より前に出す */
+}
+
+.hero-text a {
+    display: inline-block;
+    background-color: #271908;
+    color: #ffffff;
+    padding: 16px 60px;
+    font-size: 27px;
+    border-radius: 999px;
+    text-decoration: none;
+}
+
+.hero,
+.cards {
+    max-width: 1440px;          /* Figmaのフレーム25のW */
+    margin: 0 auto;         /* 真ん中に置く */
+    box-sizing: border-box; /* paddingも幅に含める */
+    display: flex;
+    gap: 40px;
+    padding: 40px
+}
+
+.card {
+    display: flex;
+    flex: 1;    /* 3枚を同じくらいの幅にする */
+    align-items: center;
+    gap: 36px;
+    background-color: #f6efec;
+    border-radius: 999px;   /* カプセル型 */
+    background: linear-gradient(
+        90deg,
+        rgba(255, 253, 252, 1) 0%,
+        rgba(255, 253, 252, 0.95) 11%,
+        rgba(255, 253, 252, 0.59) 88%,
+        rgba(255, 253, 252, 0.53) 100%
+    );
+}
+
+.card img {
+    width: 190px;
+    height: 244px;
+    border-radius: 999px;
+    object-fit: cover;
+}
+
+.card-text {
+    width: 216px;
+    flex-shrink: 0; /* 箱が縮まらないようにする */
+    font-size: 18px;
+    padding-right: 40px; /* 文字が右の丸みにかからないように */
+}
+
+.card-number {
+    font-size: 40px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.hero p {
+    font-size: 29px;
+    line-height: 46px;
+    max-width: 700px;
+    margin-top: -70px;
+}
