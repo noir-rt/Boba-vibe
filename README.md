@@ -2,7 +2,7 @@
 
 タピオカ店風のランディングページ（ヒーロー部分）をFigmaのデザインを元にHTML/CSSで再現したコーディング練習作品です。
 
-# 🚀**公開ページ**： https://noir-rt.github.io/boba-vibe/
+# 🚀**公開ページ**： https://noir-rt.github.io/Boba-vibe/
 
 ## 🖼️デザイン出典
 
