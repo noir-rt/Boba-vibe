@@ -2,7 +2,7 @@
 
 タピオカ店風のランディングページ（ヒーロー部分）をFigmaのデザインを元にHTML/CSSで再現したコーディング練習作品です。
 
-# 🚀**公開ページ**： https://noir-rt.github.io/Boba-vibe/
+# 🚀公開ページ： https://noir-rt.github.io/Boba-vibe/
 
 ## 🖼️デザイン出典
 
@@ -10,7 +10,7 @@ Figma Community 「50+ Landing page designs」(Yan Liu作)の「Boba vibe」を�
 
 - Original: https://www.figma.com/community/file/1127302394641561751
 - License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
-- 変更点: デザインをHTML/CSSデコーディングして、Webページとして再現しました。
+- 変更点: デザインをHTML/CSSでコーディングして、Webページとして再現しました。
 
 ## 💻使用技術
 
@@ -19,8 +19,8 @@ Figma Community 「50+ Landing page designs」(Yan Liu作)の「Boba vibe」を�
 
 ## 🎶工夫した点
 
-- Figmaの数値（文字サイズ・余白・幅など）を見ながら見本と並べてみた目を細かく調整しました。
-‐ `position`を使って、右上の端から背景がはみ出すレイアウトを再現しました。
+- Figmaの数値（文字サイズ・余白・幅など）を見ながら見本と並べて見た目を細かく調整しました。
+- `position`を使って、右上の端から背景がはみ出すレイアウトを再現しました。
 - カードのカプセル型の形や写真の丸みを見本に近づけて再現しました。
 
 ## ⏱️苦労した点
